@@ -29,7 +29,7 @@ Before this, I received my Bachelor’s degree (2017-2021, computer science), Ma
 
 🤝 **Looking for collaboration! If you are interested in working with me with any topics, please drop me an email.**
 
-🙌🏻 **I am actively seeking Fall 2026 and Spring 2027 Part-time Internship!**
+🙌🏻 **I am actively seeking Summer 2027 Full-time Internship!**
 
 # 🔥 News
 - *2026.05*: &nbsp;🎉🎉 Start as a student researcher at Google Deepmind! If you at Mountain View, we can have a coffee chat!
@@ -97,6 +97,14 @@ Before this, I received my Bachelor’s degree (2017-2021, computer science), Ma
 25. ``Submission to ICLR 2027`` [Harness-1: Reinforcement Learning for Search Agents with State-Externalizing Harnesses](https://arxiv.org/abs/2606.02373), Pengcheng Jiang, Zhiyi Shi, Kelly Hong, Xueqiang Xu, **Jiashuo Sun**, Jimeng Sun, Hammad Bashir, Jiawei Han
 
 26. ``KDD 2026 Tutorial`` [Structure Shapes the Future of Data×LLM Systems: Retrieval, Structuring, and Reasoning]([YOUR_LINK](https://dl.acm.org/doi/10.1145/3770855.3816461)), Pengcheng Jiang, **Jiashuo Sun**, Wonbin Kweon, Jiawei Han
+
+27. ``Submission to ICML 2027`` [Zero-Data On-Policy Self-Evolution of Large Language Models](https://arxiv.org/abs/2612.00577), **Jiashuo Sun**, Xueqiang Xu, Hao Zhang, Chengsong Huang, Shaokun Zhang, Yixuan Xie, Heng Wang, Pengcheng Jiang, Tao Feng, Jiaxuan You, Jiaxin Huang, Shaowen Wang, Jiawei Han
+
+28. ``Submission to ICML 2027`` [Replay, Don't Resample: Off-Policy Consolidation of Long-Horizon RL Experts](https://arxiv.org/abs/2611.24059), Zhenrui Yue, Gongxiaohui Chen, Huimin Zeng, Honglei Zhuang, **Jiashuo Sun**, Zhen Han, Dong Wang
+
+29. ``Submission to ICML 2027`` [Ask to Distill: Learning to Synthesize Data for On-Policy Distillation](https://arxiv.org/abs/2610.27450), **Jiashuo Sun**, Hao Zhang, Xueqiang Xu, Heng Wang, Yixuan Xie, Pengcheng Jiang, Zhenrui Yue, Jiajun Fan, Peiran Li, Ge Liu, Shaowen Wang, Jiawei Han
+
+30. ``Submission to ICML 2027`` [MemComposer: Learning to Assemble Memories for LLM Agents via Reinforcement Learning](https://arxiv.org/abs/2610.21091), Yixuan Xie, Xueqiang Xu, Xinyi Fan, Xinxi Lyu, Tao Feng, Xing Fan, Chenlei Guo, Jie Hao, Shaowen Wang, **Jiashuo Sun**, Jiawei Han
 
 # 👨‍💻 Open-Source Projects
 - [MetaGPT: The Multi-Agent Framework](https://github.com/FoundationAgents/MetaGPT)
