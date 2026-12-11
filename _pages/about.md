@@ -21,11 +21,13 @@ I am a first-year Ph.D. student in Computer Science at **University of Illinois 
 
 Before this, I received my Bachelor’s degree (2017-2021, computer science), Master's degree (2021-2024, computer science) from **Shandong University** and **Xiamen University**, respectively. I also worked as researcher at **DAMO Academy, Alibaba Group** from August, 2024 to April, 2025.
 
-🤔 Currently, my research interests are primarily focused on Large Language Models (LLMs), covering the following topics:
-- **Knowledge-Augmented LLMs** allow LLMs to make full use of external knowledge to solve real-world problems.
-- **LLM-Agent** that creates interfaces to help LLMs and humans communicate, interact, and exchange knowledge. I believe all these questions are fundamental for bridging the gap between LLMs and human intelligence, and their solutions will play significant roles in implementing a knowledge-centric AI.
-- **Reinforcement Learning** that can train the model without human knowledge and even beyond human performance.
-- **Large-Vision Language Models (LVLMs)** that enables LVLMs to better understand images, comprehend user intent, and mitigate hallucination issues.
+🤔 Currently, my research focuses on **post-training of LLMs**, with an emphasis on how models can keep improving with less and less human supervision:
+
+* **Post-Training**: Developing reinforcement learning and on-policy distillation methods that make LLMs and LLM agents stronger reasoners and more reliable decision-makers, with a focus on training efficiency, stability, and long-horizon tasks.
+* **Synthetic Data**: Rather than relying on fixed, human-curated datasets, I study how models can learn to generate their own training data: deciding *what* to ask, *which* problems are most informative, and *how* to turn a teacher's knowledge into targeted supervision for the student.
+* **Self-Evolving LLMs**: Building models that improve themselves from zero external data, generating, solving, and learning from their own tasks in a closed loop, toward systems that can eventually go beyond the limits of human-provided knowledge.
+
+I believe these three directions are closely connected: as high-quality human data becomes scarce, the ability of models to create their own learning signal will be central to the next stage of LLM progress.
 
 🤝 **Looking for collaboration! If you are interested in working with me with any topics, please drop me an email.**
 
