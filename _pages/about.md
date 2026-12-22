@@ -31,8 +31,6 @@ I believe these three directions are closely connected: as high-quality human da
 
 🤝 **Looking for collaboration! If you are interested in working with me with any topics, please drop me an email.**
 
-🙌🏻 **I am actively seeking Summer 2027 Full-time Internship!**
-
 # 🔥 News
 - *2026.05*: &nbsp;🎉🎉 Start as a student researcher at Google Deepmind! If you at Mountain View, we can have a coffee chat!
 - *2026.05*: &nbsp;🎉🎉 One paper ([BAR-RAG](https://arxiv.org/pdf/2602.03689)) is accepted by ICML 2026! See you in Seoul!
