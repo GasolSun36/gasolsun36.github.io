@@ -49,9 +49,9 @@ I believe these three directions are closely connected: as high-quality human da
 
 # 📝 Publications <a href='https://scholar.google.com/citations?user=JCUiEM4AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
 
-1. ``Submission to ICML 2027`` [Ask to Distill: Learning to Synthesize Data for On-Policy Distillation](https://arxiv.org/abs/2610.27450), **Jiashuo Sun**, Hao Zhang, Xueqiang Xu, Heng Wang, Yixuan Xie, Pengcheng Jiang, Zhenrui Yue, Jiajun Fan, Peiran Li, Ge Liu, Shaowen Wang, Jiawei Han
+1. ``Submission to ICML 2027`` [Zero-Data On-Policy Self-Evolution of Large Language Models](https://arxiv.org/abs/2612.00577), **Jiashuo Sun**, Xueqiang Xu, Hao Zhang, Chengsong Huang, Shaokun Zhang, Yixuan Xie, Heng Wang, Pengcheng Jiang, Tao Feng, Jiaxuan You, Jiaxin Huang, Shaowen Wang, Jiawei Han
 
-2. ``Submission to ICML 2027`` [Zero-Data On-Policy Self-Evolution of Large Language Models](https://arxiv.org/abs/2612.00577), **Jiashuo Sun**, Xueqiang Xu, Hao Zhang, Chengsong Huang, Shaokun Zhang, Yixuan Xie, Heng Wang, Pengcheng Jiang, Tao Feng, Jiaxuan You, Jiaxin Huang, Shaowen Wang, Jiawei Han
+2. ``Submission to ICML 2027`` [Ask to Distill: Learning to Synthesize Data for On-Policy Distillation](https://arxiv.org/abs/2610.27450), **Jiashuo Sun**, Hao Zhang, Xueqiang Xu, Heng Wang, Yixuan Xie, Pengcheng Jiang, Zhenrui Yue, Jiajun Fan, Peiran Li, Ge Liu, Shaowen Wang, Jiawei Han
 
 3. ``Submission to ICML 2027`` [Replay, Don't Resample: Off-Policy Consolidation of Long-Horizon RL Experts](https://arxiv.org/abs/2611.24059), Zhenrui Yue, Gongxiaohui Chen, Huimin Zeng, Honglei Zhuang, **Jiashuo Sun**, Zhen Han, Dong Wang
 
